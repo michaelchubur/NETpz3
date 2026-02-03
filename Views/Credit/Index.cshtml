@@ -1,0 +1,160 @@
+﻿@model BankCreditAudit.ViewModels.ClientCardViewModel
+
+<h2>Bank Client Credit Audit</h2>
+
+<form method="post" class="p-4 border rounded bg-light">
+    <h4 class="mb-3">Client Audit Information</h4>
+
+    <div class="row">
+        <div class="col-md-4">
+            <h5>Demographics</h5>
+            <div class="form-group mb-2">
+                <label>Age</label>
+                <input asp-for="Client.Age" class="form-control" type="number" step="1" />
+            </div>
+            <div class="form-group mb-2">
+                <label>Job</label>
+                <select asp-for="Client.Job" class="form-control">
+                    <option value="admin.">Admin</option>
+                    <option value="blue-collar">Blue Collar</option>
+                    <option value="entrepreneur">Entrepreneur</option>
+                    <option value="housemaid">Housemaid</option>
+                    <option value="management">Management</option>
+                    <option value="retired">Retired</option>
+                    <option value="self-employed">Self-employed</option>
+                    <option value="services">Services</option>
+                    <option value="student">Student</option>
+                    <option value="technician">Technician</option>
+                    <option value="unemployed">Unemployed</option>
+                </select>
+            </div>
+            <div class="form-group mb-2">
+                <label>Marital Status</label>
+                <select asp-for="Client.Marital" class="form-control">
+                    <option value="married">Married</option>
+                    <option value="single">Single</option>
+                    <option value="divorced">Divorced</option>
+                </select>
+            </div>
+            <div class="form-group mb-2">
+                <label>Education</label>
+                <select asp-for="Client.Education" class="form-control">
+                    <option value="primary">Primary</option>
+                    <option value="secondary">Secondary</option>
+                    <option value="tertiary">Tertiary</option>
+                    <option value="unknown">Unknown</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <h5>Financials</h5>
+            <div class="form-group mb-2">
+                <label>Balance (€)</label>
+                <input asp-for="Client.Balance" class="form-control" type="number" />
+            </div>
+            <div class="form-group mb-2">
+                <label>Has Credit Default?</label>
+                <select asp-for="Client.Default" class="form-control">
+                    <option value="no">No</option>
+                    <option value="yes">Yes</option>
+                </select>
+            </div>
+            <div class="form-group mb-2">
+                <label>Housing Loan?</label>
+                <select asp-for="Client.Housing" class="form-control">
+                    <option value="no">No</option>
+                    <option value="yes">Yes</option>
+                </select>
+            </div>
+            <div class="form-group mb-2">
+                <label>Personal Loan?</label>
+                <select asp-for="Client.Loan" class="form-control">
+                    <option value="no">No</option>
+                    <option value="yes">Yes</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <h5>Last Contact Info</h5>
+            <div class="form-group mb-2">
+                <label>Contact Method</label>
+                <select asp-for="Client.Contact" class="form-control">
+                    <option value="cellular">Cellular</option>
+                    <option value="telephone">Telephone</option>
+                    <option value="unknown">Unknown</option>
+                </select>
+            </div>
+            <div class="form-group mb-2">
+                <label>Last Contact Day (1-31)</label>
+                <input asp-for="Client.Day" class="form-control" type="number" />
+            </div>
+            <div class="form-group mb-2">
+                <label>Last Contact Month</label>
+                <select asp-for="Client.Month" class="form-control">
+                    <option value="jan">January</option>
+                    <option value="feb">February</option>
+                    <option value="mar">March</option>
+                    <option value="apr">April</option>
+                    <option value="may">May</option>
+                    <option value="jun">June</option>
+                    <option value="jul">July</option>
+                    <option value="aug">August</option>
+                    <option value="sep">September</option>
+                    <option value="oct">October</option>
+                    <option value="nov">November</option>
+                    <option value="dec">December</option>
+                </select>
+            </div>
+            <div class="form-group mb-2">
+                <label>Duration (seconds)</label>
+                <input asp-for="Client.Duration" class="form-control" type="number" />
+            </div>
+        </div>
+    </div>
+
+    <hr />
+
+    <div class="row">
+        <div class="col-md-6">
+            <h5>Previous Campaigns</h5>
+            <div class="form-group mb-2">
+                <label>Campaign (Times Contacted)</label>
+                <input asp-for="Client.Campaign" class="form-control" type="number" />
+            </div>
+            <div class="form-group mb-2">
+                <label>P-Days (-1 if never)</label>
+                <input asp-for="Client.Pdays" class="form-control" type="number" />
+            </div>
+        </div>
+        <div class="col-md-6">
+            <h5>History</h5>
+            <div class="form-group mb-2">
+                <label>Previous Contacts</label>
+                <input asp-for="Client.Previous" class="form-control" type="number" />
+            </div>
+            <div class="form-group mb-2">
+                <label>Previous Outcome</label>
+                <select asp-for="Client.Poutcome" class="form-control">
+                    <option value="unknown">Unknown</option>
+                    <option value="other">Other</option>
+                    <option value="failure">Failure</option>
+                    <option value="success">Success</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-4 text-center">
+        <button type="submit" class="btn btn-primary btn-lg px-5">Evaluate Client Credit</button>
+    </div>
+</form>
+
+@if (Model.Result != null)
+{
+<hr />
+<h3>Result</h3>
+<p>Approval probability: @(Model.Result.Probability * 100)%</p>
+<p>Decision: @(Model.Result.Prediction ? "Likely Approved" : "Likely Rejected")</p>
+}
