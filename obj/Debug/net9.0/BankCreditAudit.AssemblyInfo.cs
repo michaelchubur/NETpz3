@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BankCreditAudit")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+93eb97a0db6ea71873c1023a1a1e7f03c265710c")]
 [assembly: System.Reflection.AssemblyProductAttribute("BankCreditAudit")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BankCreditAudit")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

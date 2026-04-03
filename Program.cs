@@ -1,5 +1,7 @@
+using BankCreditAudit.Data;
 using BankCreditAudit.ML.Prediction;
 using BankCreditAudit.ML.Training;
+using Microsoft.EntityFrameworkCore;
 using BankCreditAudit.Models;
 using Microsoft.ML;
 
@@ -7,9 +9,12 @@ using Microsoft.ML;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
 builder.Services.AddControllersWithViews();
+
 builder.Services.AddSingleton<CreditPredictor>();
+
+builder.Services.AddDbContext<ApplicationDbContext>(options =>
+    options.UseSqlite("Data Source=CreditAudit.db"));
 
 var app = builder.Build();
 

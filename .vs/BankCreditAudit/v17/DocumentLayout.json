@@ -3,40 +3,80 @@
   "WorkspaceRootPath": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|c:\\users\\mihae\\source\\repos\\bankcreditaudit\\ml\\prediction\\creditpredictor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|solutionrelative:ml\\prediction\\creditpredictor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|c:\\users\\mihae\\source\\repos\\bankcreditaudit\\ml\\training\\creditmodeltrainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|solutionrelative:ml\\training\\creditmodeltrainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|c:\\users\\mihae\\source\\repos\\bankcreditaudit\\models\\auditrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|solutionrelative:models\\auditrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|c:\\users\\mihae\\source\\repos\\bankcreditaudit\\models\\bankclientdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|solutionrelative:models\\bankclientdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|c:\\users\\mihae\\source\\repos\\bankcreditaudit\\viewmodels\\clientcardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|solutionrelative:viewmodels\\clientcardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|c:\\users\\mihae\\source\\repos\\bankcreditaudit\\views\\credit\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|solutionrelative:views\\credit\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|c:\\users\\mihae\\source\\repos\\bankcreditaudit\\models\\contactinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|solutionrelative:models\\contactinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|c:\\users\\mihae\\source\\repos\\bankcreditaudit\\models\\creditprediction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|solutionrelative:models\\creditprediction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|c:\\users\\mihae\\source\\repos\\bankcreditaudit\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|solutionrelative:models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|c:\\users\\mihae\\source\\repos\\bankcreditaudit\\controllers\\creditcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|solutionrelative:controllers\\creditcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|c:\\users\\mihae\\source\\repos\\bankcreditaudit\\ml\\prediction\\creditpredictor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|solutionrelative:ml\\prediction\\creditpredictor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|c:\\users\\mihae\\source\\repos\\bankcreditaudit\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|c:\\users\\mihae\\source\\repos\\bankcreditaudit\\migrations\\20260403090525_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|solutionrelative:migrations\\20260403090525_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|c:\\users\\mihae\\source\\repos\\bankcreditaudit\\views\\credit\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|solutionrelative:views\\credit\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|c:\\users\\mihae\\source\\repos\\bankcreditaudit\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|c:\\users\\mihae\\source\\repos\\bankcreditaudit\\ml\\training\\creditmodeltrainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|solutionrelative:ml\\training\\creditmodeltrainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|c:\\users\\mihae\\source\\repos\\bankcreditaudit\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|c:\\users\\mihae\\source\\repos\\bankcreditaudit\\viewmodels\\clientcardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|solutionrelative:viewmodels\\clientcardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|c:\\users\\mihae\\source\\repos\\bankcreditaudit\\models\\customerfinancials.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|solutionrelative:models\\customerfinancials.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|c:\\users\\mihae\\source\\repos\\bankcreditaudit\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|c:\\users\\mihae\\source\\repos\\bankcreditaudit\\bankcreditaudit.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|solutionrelative:bankcreditaudit.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|c:\\users\\mihae\\source\\repos\\bankcreditaudit\\migrations\\20260403105616_advancedcontactschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|solutionrelative:migrations\\20260403105616_advancedcontactschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|c:\\users\\mihae\\source\\repos\\bankcreditaudit\\migrations\\20260403103000_normalizeddb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C16DE9-B549-442F-8E5E-8116EEF49FCE}|BankCreditAudit.csproj|solutionrelative:migrations\\20260403103000_normalizeddb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -46,7 +86,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -62,72 +102,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "BankClientData.cs",
-              "DocumentMoniker": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Models\\BankClientData.cs",
-              "RelativeDocumentMoniker": "Models\\BankClientData.cs",
-              "ToolTip": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Models\\BankClientData.cs",
-              "RelativeToolTip": "Models\\BankClientData.cs",
-              "ViewState": "AgIAACQAAAAAAAAAAAAYwC0AAAAAAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Models\\Customer.cs",
+              "RelativeToolTip": "Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T21:33:47.36Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "CreditPredictor.cs",
-              "DocumentMoniker": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\ML\\Prediction\\CreditPredictor.cs",
-              "RelativeDocumentMoniker": "ML\\Prediction\\CreditPredictor.cs",
-              "ToolTip": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\ML\\Prediction\\CreditPredictor.cs",
-              "RelativeToolTip": "ML\\Prediction\\CreditPredictor.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T21:35:26.067Z",
+              "WhenOpened": "2026-04-03T08:03:27.101Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "ClientCardViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\ViewModels\\ClientCardViewModel.cs",
-              "RelativeDocumentMoniker": "ViewModels\\ClientCardViewModel.cs",
-              "ToolTip": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\ViewModels\\ClientCardViewModel.cs",
-              "RelativeToolTip": "ViewModels\\ClientCardViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T21:37:40.273Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Views\\Credit\\Index.cshtml",
-              "RelativeDocumentMoniker": "Views\\Credit\\Index.cshtml",
-              "ToolTip": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Views\\Credit\\Index.cshtml",
-              "RelativeToolTip": "Views\\Credit\\Index.cshtml",
-              "ViewState": "AgIAAIEAAAAAAAAAAAAmwJAAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-03T21:38:53.486Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CreditModelTrainer.cs",
-              "DocumentMoniker": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\ML\\Training\\CreditModelTrainer.cs",
-              "RelativeDocumentMoniker": "ML\\Training\\CreditModelTrainer.cs",
-              "ToolTip": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\ML\\Training\\CreditModelTrainer.cs",
-              "RelativeToolTip": "ML\\Training\\CreditModelTrainer.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAAAowDAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T21:35:02.373Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
               "Title": "CreditPrediction.cs",
               "DocumentMoniker": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Models\\CreditPrediction.cs",
               "RelativeDocumentMoniker": "Models\\CreditPrediction.cs",
@@ -140,13 +128,52 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 2,
+              "Title": "ContactInfo.cs",
+              "DocumentMoniker": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Models\\ContactInfo.cs",
+              "RelativeDocumentMoniker": "Models\\ContactInfo.cs",
+              "ToolTip": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Models\\ContactInfo.cs",
+              "RelativeToolTip": "Models\\ContactInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T10:50:28.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BankClientData.cs",
+              "DocumentMoniker": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Models\\BankClientData.cs",
+              "RelativeDocumentMoniker": "Models\\BankClientData.cs",
+              "ToolTip": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Models\\BankClientData.cs",
+              "RelativeToolTip": "Models\\BankClientData.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T21:33:47.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuditRecord.cs",
+              "DocumentMoniker": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Models\\AuditRecord.cs",
+              "RelativeDocumentMoniker": "Models\\AuditRecord.cs",
+              "ToolTip": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Models\\AuditRecord.cs",
+              "RelativeToolTip": "Models\\AuditRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T10:23:49.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "CreditController.cs",
               "DocumentMoniker": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Controllers\\CreditController.cs",
               "RelativeDocumentMoniker": "Controllers\\CreditController.cs",
               "ToolTip": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Controllers\\CreditController.cs",
               "RelativeToolTip": "Controllers\\CreditController.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAowBEAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAADMAAAAAAAAAAAAmwGAAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-03T21:38:08.991Z",
               "EditorCaption": ""
@@ -159,7 +186,7 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwCEAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-03T21:35:40.93Z",
               "EditorCaption": ""
@@ -167,15 +194,153 @@
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "BankCreditAudit",
+              "Title": "20260403090525_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Migrations\\20260403090525_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260403090525_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Migrations\\20260403090525_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260403090525_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T09:05:26.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Views\\Credit\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Credit\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Views\\Credit\\Index.cshtml",
+              "RelativeToolTip": "Views\\Credit\\Index.cshtml",
+              "ViewState": "AgIAAP0AAAAAAAAAAAAYwA0BAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-03T21:38:53.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreditPredictor.cs",
+              "DocumentMoniker": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\ML\\Prediction\\CreditPredictor.cs",
+              "RelativeDocumentMoniker": "ML\\Prediction\\CreditPredictor.cs",
+              "ToolTip": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\ML\\Prediction\\CreditPredictor.cs",
+              "RelativeToolTip": "ML\\Prediction\\CreditPredictor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T21:35:26.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T08:05:50.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreditModelTrainer.cs",
+              "DocumentMoniker": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\ML\\Training\\CreditModelTrainer.cs",
+              "RelativeDocumentMoniker": "ML\\Training\\CreditModelTrainer.cs",
+              "ToolTip": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\ML\\Training\\CreditModelTrainer.cs",
+              "RelativeToolTip": "ML\\Training\\CreditModelTrainer.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T21:35:02.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T08:26:19.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ClientCardViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\ViewModels\\ClientCardViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ClientCardViewModel.cs",
+              "ToolTip": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\ViewModels\\ClientCardViewModel.cs",
+              "RelativeToolTip": "ViewModels\\ClientCardViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T21:37:40.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CustomerFinancials.cs",
+              "DocumentMoniker": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Models\\CustomerFinancials.cs",
+              "RelativeDocumentMoniker": "Models\\CustomerFinancials.cs",
+              "ToolTip": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Models\\CustomerFinancials.cs",
+              "RelativeToolTip": "Models\\CustomerFinancials.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T10:23:36.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-03T13:49:20.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20260403105616_AdvancedContactSchema.cs",
+              "DocumentMoniker": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Migrations\\20260403105616_AdvancedContactSchema.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260403105616_AdvancedContactSchema.cs",
+              "ToolTip": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Migrations\\20260403105616_AdvancedContactSchema.cs",
+              "RelativeToolTip": "Migrations\\20260403105616_AdvancedContactSchema.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T10:56:16.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20260403103000_NormalizedDB.cs",
+              "DocumentMoniker": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Migrations\\20260403103000_NormalizedDB.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260403103000_NormalizedDB.cs",
+              "ToolTip": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\Migrations\\20260403103000_NormalizedDB.cs",
+              "RelativeToolTip": "Migrations\\20260403103000_NormalizedDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T10:30:00.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BankCreditAudit.csproj",
               "DocumentMoniker": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\BankCreditAudit.csproj",
               "RelativeDocumentMoniker": "BankCreditAudit.csproj",
               "ToolTip": "C:\\Users\\mihae\\source\\repos\\BankCreditAudit\\BankCreditAudit.csproj",
               "RelativeToolTip": "BankCreditAudit.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-02-03T21:37:07.449Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-03T21:37:07.449Z"
             }
           ]
         }
